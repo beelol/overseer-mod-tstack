@@ -1,4 +1,6 @@
-# tstack, an Overseer mod
+# Overseer mod for tstack (unofficial)
+
+[tstack](https://github.com/t3dotgg/tstack) is a separate project by Theo Browne. This mod connects it to Overseer. It is not made, endorsed by or affiliated with that project.
 
 A recipe for Overseer: it hands the nine on-demand skills of [t3dotgg/tstack](https://github.com/t3dotgg/tstack) to the agent's harness, read at the pinned commit in `mod.toml`. This repository holds only the recipe; the skills and their license stay upstream. Newer upstream commits show in Overseer's Mods list as an update to review.
 

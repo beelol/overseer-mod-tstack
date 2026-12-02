@@ -1,8 +1,8 @@
 schema_version = 3
 id = "tstack"
-name = "tstack"
-version = "2"
-summary = "Nine on-demand skills from t3dotgg/tstack."
+name = "tstack for Overseer"
+version = "3"
+summary = "Unofficial. Adds the nine on-demand skills from t3dotgg/tstack."
 homepage = "https://github.com/t3dotgg/tstack"
 
 [sources.tstack]
