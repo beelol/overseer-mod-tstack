@@ -1,0 +1,16 @@
+schema_version = 3
+id = "tstack"
+name = "tstack"
+version = "2"
+summary = "Nine on-demand skills from t3dotgg/tstack."
+homepage = "https://github.com/t3dotgg/tstack"
+
+[sources.tstack]
+github = "t3dotgg/tstack"
+commit = "1085050f3baed1ac724caa4a8166145fb2ac88af"
+include = ["LICENSE"]
+
+[[hooks.before_launch]]
+action = "add_skills"
+source = "tstack"
+dir = "skills"
